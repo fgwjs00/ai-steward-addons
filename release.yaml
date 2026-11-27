@@ -1,13 +1,13 @@
 product: AI Steward
-release_version: 0.15.1
-display_version: Beta 0.15.1
+release_version: 0.15.2
+display_version: Beta 0.15.2
 channel: beta
 release_date: '2026-11-27'
 packaging_architecture: rust_python_hybrid_v1
 addon_slug: ai_steward
 distribution: image
 image: crpi-sijm6r9k7e2benib.cn-hangzhou.personal.cr.aliyuncs.com/fgwjs00/ai_steward
-image_digest: ccae2858baf2d1a1269e8ae454cec7a700c90f035c701b893c5cf035982964a7
+image_digest: 61d5123e1e2f0f3d62e9aad5f676ec233c5560cf18f423679f88f163fbbfe1f0
 supported_arch:
 - amd64
 home_query_v1_sha256: c9315994b6f9e57145fa005e037833709710ebc6cb83a1a700afa8d5e4b68755

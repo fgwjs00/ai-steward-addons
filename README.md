@@ -1,6 +1,6 @@
 # AI Steward Home Assistant Add-on 发布仓
 
-- 当前发布版本：`Beta 0.15.1`
+- 当前发布版本：`Beta 0.15.2`
 - 仓库地址：https://github.com/fgwjs00/ai-steward-addons
 - 运行架构：`amd64`（x86_64 主机） / `aarch64`（ARM64 轻主机）
 - 分发形态：Rust + Python 混合加密预构建镜像（本仓库仅含 Home Assistant 商店元数据，不含业务源码）
@@ -13,4 +13,4 @@
 
 ## 版本说明
 
-建立 Rust (_steward_guard + steward-runner) + Python (STWDENC1 ChaCha20-Poly1305 内存解密字节码包) 混合闭源打包体系与独立 ai-steward-addons 发布仓工作区；兼容 amd64 主机与 aarch64 轻主机。
+新增 Home Assistant Supervisor 多源（Gitee/GitHub/Local）私网自动寻址、首次启动免填初始密码自举以及 SmartAgent 管理界面一键配对握手接口（/v1/local/smartagent-pairing/*），支持热加载持久化与一键解绑。
