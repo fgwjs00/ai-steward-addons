@@ -1,0 +1,60 @@
+name: AI Steward
+version: 0.15.1
+slug: ai_steward
+description: Independent conversation, agenda, memory and voice service for SmartAgent
+url: https://github.com/fgwjs00/ai-steward-addons
+arch:
+- amd64
+startup: services
+boot: auto
+init: false
+ports:
+  8244/tcp: 8244
+  8245/tcp: 8245
+ports_description:
+  8244/tcp: S31 WSS voice
+  8245/tcp: HTTPS owner-confirmed terminal pairing
+map:
+- addon_config:rw
+- share:ro
+watchdog: http://[HOST]:8240/v1/health
+options:
+  bootstrap_owner_password: ''
+  smartagent_model_base_url: http://49772a52-smart-agent-core:18105
+  smartagent_home_query_base_url: ''
+  smartagent_agenda_base_url: ''
+  smartagent_agenda_token: ''
+  smartagent_events_token: ''
+  smartagent_events_household_id: ''
+  device_delegation_enabled: false
+  proactive_delivery_worker_enabled: false
+  voice_enabled: false
+  qwen_model: qwen-plus
+  qwen_vision_model: qwen-vl-plus
+  qwen_search_mode: auto
+  qwen_playback_enabled: false
+  reminder_playback_enabled: false
+  terminal_device_input_enabled: false
+schema:
+  bootstrap_owner_password: password
+  smartagent_model_base_url: str
+  smartagent_home_query_base_url: str?
+  smartagent_agenda_base_url: str?
+  smartagent_agenda_token: password?
+  smartagent_events_token: password?
+  smartagent_events_household_id: str?
+  device_delegation_enabled: bool
+  proactive_delivery_worker_enabled: bool?
+  voice_enabled: bool
+  qwen_model: str
+  qwen_vision_model: str?
+  qwen_search_mode: list(off|auto|forced)
+  qwen_playback_enabled: bool
+  reminder_playback_enabled: bool
+  terminal_device_input_enabled: bool
+environment:
+  STEWARD_ENVIRONMENT: production
+  STEWARD_DATABASE_PATH: /data/steward.db
+  STEWARD_API_HOST: 0.0.0.0
+  STEWARD_API_PORT: '8240'
+image: crpi-sijm6r9k7e2benib.cn-hangzhou.personal.cr.aliyuncs.com/fgwjs00/ai_steward
