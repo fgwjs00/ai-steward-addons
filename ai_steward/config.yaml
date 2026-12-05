@@ -1,5 +1,5 @@
 name: AI Steward
-version: 0.15.4
+version: 0.15.5
 slug: ai_steward
 description: Independent conversation, agenda, memory and voice service for SmartAgent
 url: https://github.com/fgwjs00/ai-steward-addons
@@ -30,8 +30,10 @@ options:
   proactive_delivery_worker_enabled: false
   voice_enabled: false
   qwen_model: qwen-plus
+  qwen_fast_model: ''
   qwen_vision_model: qwen-vl-plus
   qwen_search_mode: auto
+  shared_screen_household_write_enabled: true
   qwen_playback_enabled: false
   reminder_playback_enabled: false
   reminder_bypass_quiet_hours: true
@@ -50,8 +52,10 @@ schema:
   proactive_delivery_worker_enabled: bool?
   voice_enabled: bool
   qwen_model: str
+  qwen_fast_model: str?
   qwen_vision_model: str?
   qwen_search_mode: list(off|auto|forced)
+  shared_screen_household_write_enabled: bool?
   qwen_playback_enabled: bool
   reminder_playback_enabled: bool
   reminder_bypass_quiet_hours: bool?
